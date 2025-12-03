@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>All Complaints</h2>
+
+{% for c in complaints %}
+<div class="card">
+    <h3>{{ c.title }}</h3>
+    <p>Status: {{ c.status }}</p>
+    {% if c.flagged %}<p style="color:red;">FLAGGED</p>{% endif %}
+    <a href="/complaint/{{ c.id }}">View</a>
+</div>
+<hr>
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>View Complaint</h2>
+
+<div class="card">
+
+    <p><strong>Truck #:</strong> {{ complaint.truck }}</p>
+    <p><strong>Street:</strong> {{ complaint.street }}</p>
+    <p><strong>Time:</strong> {{ complaint.time }}</p>
+    <p><strong>Description:</strong> {{ complaint.description }}</p>
+    <p><strong>Civilian Contact:</strong> {{ complaint.contact }}</p>
+    <p><strong>Status:</strong> {{ complaint.status }}</p>
+
+    {% if complaint.flagged %}
+        <p style="color: red;">⚠ FLAGGED</p>
+    {% endif %}
+
+    <br>
+    <a href="/flag/{{ complaint.id }}">Flag Complaint</a> |
+    <a href="/close/{{ complaint.id }}">Close Complaint</a> |
+    <a href="/complaints">Back</a>
+
+</div>
+
+{% endblock %}

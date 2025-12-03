@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "title": "Truck 1",
+        "description": "Truck 1 has had a crash\r\n",
+        "status": "Open",
+        "flagged": false,
+        "date": "2025-12-03 15:48"
+    },
+    {
+        "id": 2,
+        "title": "Truck 1",
+        "description": "Truck crushed a car.",
+        "status": "Open",
+        "flagged": false,
+        "date": "2025-12-03 15:49"
+    }
+]

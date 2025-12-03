@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Submit Complaint</h2>
+
+<div class="form-container">
+
+    <form method="POST">
+
+        <!-- Truck Number -->
+        <label for="truck">Truck #:</label><br>
+        <select name="truck" id="truck" required>
+            <option value="">Select Truck</option>
+            <option value="101">Truck 101</option>
+            <option value="102">Truck 102</option>
+            <option value="103">Truck 103</option>
+            <option value="104">Truck 104</option>
+            <!-- Add more if needed -->
+        </select>
+        <br><br>
+
+        <!-- Street -->
+        <label for="street">Street:</label><br>
+        <input type="text" name="street" id="street" required>
+        <br><br>
+
+        <!-- Time -->
+        <label for="time">Time:</label><br>
+        <input type="time" name="time" id="time" required>
+        <br><br>
+
+        <!-- Description -->
+        <label for="description">Description:</label><br>
+        <textarea name="description" id="description" required></textarea>
+        <br><br>
+
+        <!-- Civilian Contact -->
+        <label for="contact">Civilian Contact:</label><br>
+        <input type="text" name="contact" id="contact" placeholder="Optional">
+        <br><br>
+
+        <button type="submit">Submit Complaint</button>
+    </form>
+
+</div>
+
+{% endblock %}

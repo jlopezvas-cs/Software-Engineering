@@ -1,0 +1,17 @@
+.form-container {
+    background: #f7f7f7;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+}
+
+.card {
+    padding: 20px;
+    background: #efefef;
+    width: 350px;
+    border-radius: 10px;
+}
